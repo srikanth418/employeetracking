@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500563438387",
+    "project_id": "employeetracking-f271b",
+    "storage_bucket": "employeetracking-f271b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500563438387:android:20e79dba66f6bb515b6c46",
+        "android_client_info": {
+          "package_name": "com.sreekanth418.employeetracking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzQtxiy2m5H2Z3Xyt1mEaAGYKzPl9wrGE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
